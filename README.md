@@ -1,0 +1,1 @@
+## This repository collects the projects during courses
